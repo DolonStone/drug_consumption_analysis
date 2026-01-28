@@ -6,6 +6,6 @@ This dataset, along with the resulting associations that can be made, will be a 
 
 Graphs drawn from this data could give insight into the areas of society that require extra help. 
 Predictive models based on this data would allow the knowledge of whether a specific person might be at risk of drug use based on their personality, age and education, 
-and which class of drugs they would be at risk of repeated use of.
+and which class of drugs they would be at risk of repeated use of. Detailed analysis can be found here: https://docs.google.com/presentation/d/1m7IzDsHZeuYDuOnZ-GO5Rh7G9e6VJvjqfbc7kFSu6Sw/edit?usp=sharing
 
-This is a dataset analysis using libraries numpy, pandas and matplotlib to analyse and display statistics and comparisons drawn from The Drug Consumption (Quantified) dataset.
+This is a Python-based dataset analysis using libraries numpy, pandas and matplotlib to analyse and display statistics and comparisons drawn from The Drug Consumption (Quantified) dataset.
